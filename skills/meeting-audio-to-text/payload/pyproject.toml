@@ -1,0 +1,11 @@
+[project]
+name = "recording-transcription-smart-meeting"
+version = "0.1.0"
+description = "录音转文字·智能会议：音频转写与智能会议总结"
+requires-python = ">=3.13"
+dependencies = [
+    "av>=18.1.0",
+    "httpx>=0.28.1",
+    "pydantic>=2,<3",
+    "python-docx>=1.2.0",
+]
